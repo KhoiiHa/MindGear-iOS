@@ -1,6 +1,6 @@
 {
   "playlistId": "PLgCOAz4cqZMTQ4Blgkfr4IqU2YAJWJzN1",
-  "fetchedAt": "2026-12-12T04:58:35.701Z",
+  "fetchedAt": "2026-12-13T03:46:06.822Z",
   "count": 121,
   "videos": [
     {
@@ -122,8 +122,8 @@
     },
     {
       "id": "kFMRR22HGI8",
-      "title": "Private video",
-      "description": "This video is private.",
+      "title": "Deleted video",
+      "description": "This video is unavailable.",
       "publishedAt": "2026-09-15T04:42:07Z",
       "position": 9,
       "channelTitle": "Simon Sinek",
